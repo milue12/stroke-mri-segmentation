@@ -1,0 +1,2 @@
+﻿contrast_name,small_contrast,medium_contrast,n,delta,ci_low,ci_high,resamples,seed
+(Medium_100 - Medium_25) - (Small_100 - Small_25),-0.012597329863078995,0.0003889258617439828,200,0.012986255724822975,-0.014086031396203288,0.03895513303727059,20000,20261110

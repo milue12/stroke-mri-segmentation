@@ -1,0 +1,27 @@
+{
+  "split_signatures": {
+    "train_025": "c45db771ae97b3efe6bad102a3dd53cc716a75241199c91a8b6e3f7d07b800d0",
+    "train_050": "cddb6d3498a442c779bf5ea3ef452d7f534b74f9ef100eb8b9bd2f4812744261",
+    "train_100": "f91a1013b2a3bc664c4cde8ecb4b2487369a85a87905ca567475cf4cf8fa18d0",
+    "development": "c4db09a776214532347954cc62d7a21dd5ff91ccc8c95453b09663c28ffe6ca5"
+  },
+  "original_24k_sha256": {
+    "small:0.25": "c7efbe4839d017a230c37dd8fd3f7a79c3df681366452fa3ea34ce0c9bc83523",
+    "small:1.0": "5d16106356cbb92b069c3e424d2ab2f5ae8148fb8b0e546b8c420fba055c8e7d",
+    "medium:0.25": "170e94eefb8e4e0efba7c42015e0564c969b29ddc1c9d3f25e54177a1d259269",
+    "medium:1.0": "32e67ab528f188834621f0fac8f33248816bea134d8fec223aca28d453b1b45a"
+  },
+  "dataset_id": 71964,
+  "train_volumes": [
+    1496,
+    2992,
+    5986
+  ],
+  "development_volumes": [
+    200,
+    200
+  ],
+  "split_seed": 2026,
+  "bootstrap_seed": 20261110,
+  "bootstrap_repetitions": 20000
+}
