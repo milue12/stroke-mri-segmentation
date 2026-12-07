@@ -2,7 +2,7 @@
 
 ## 1. 프로젝트 개요
 
-허혈성 병변을 DWI에서 어디까지 분할할 수 있는지 검증한 개인 딥러닝 프로젝트다. 학습 데이터가 많을수록 좋아지는지, 병변 경계 대신 중심점을 표시하면 성능이 얼마나 달라지는지 비교했다. [AI Hub 뇌졸중 이미지 합성 데이터](https://www.aihub.or.kr/aihubdata/data/view.do?dataSetSn=71964)의 DWI 부분과 PyTorch, NumPy, Jupyter Notebook을 사용했다. 원래 구현과 실험 정리에는 Codex를 활용했다.
+허혈성 병변을 DWI에서 어디까지 분할할 수 있는지 검증한 개인 딥러닝 프로젝트다. 학습 데이터가 많을수록 좋아지는지, 병변 경계 대신 중심점을 표시하면 성능이 얼마나 달라지는지 비교했다. [AI Hub 뇌졸중 이미지 합성 데이터](https://www.aihub.or.kr/aihubdata/data/view.do?dataSetSn=71964)의 DWI 부분과 PyTorch, NumPy, Jupyter Notebook을 사용했다. 실험 정리에는 Codex를 활용했다.
 
 기본 24k 학습 10회, seed 반복 16회, 기존 체크포인트의 24k→48k 연장 4회로 **총 30회**를 기록했다.
 
