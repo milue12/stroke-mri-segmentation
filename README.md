@@ -43,7 +43,7 @@ Seed 43·44에서는 두 모델의 25%·100% Polygon과 R3·R5를 각각 한 번
 
 [실험 세부 요약](docs/experiment_summary.md) · [학습 곡선](results/extended_training/learning_curves.png)
 
-+### 결과 그래프
+### 결과 그래프
 
 **데이터 규모** · Seed 42, 24k 예산 내 최고 체크포인트. 원본 Polygon을 기준으로 양성 개발 볼륨 200개의 평균 Dice를 비교했다.
 
